@@ -1,0 +1,2 @@
+import{E as a,F as e,p as i}from"./withTimeout-klBr8svD.js";import{aN as c}from"./StatusDot-CvCU2fHc.js";async function p(n,{account:o=n.account,message:r}){if(!o)throw new c({docsPath:"/docs/actions/wallet/signMessage"});const t=i(o);if(t.signMessage)return t.signMessage({message:r});const s=typeof r=="string"?a(r):r.raw instanceof Uint8Array?e(r.raw):r.raw;return n.request({method:"personal_sign",params:[s,t.address]},{retryCount:0})}export{p as s};
+//# sourceMappingURL=signMessage-DquNKJWG.js.map

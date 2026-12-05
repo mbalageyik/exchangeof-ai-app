@@ -1,0 +1,2 @@
+import{j as t}from"./icons-DFTREsu7.js";import{a}from"./disclosure-D8HdRKI6.js";import{t as o}from"./StatusDot-CvCU2fHc.js";function n({chainId:s}){const e=a(s);return e?t.jsxs("p",{className:"max-w-none text-caption text-fg-2",children:[t.jsx(o,{tone:"muted",hollow:!0,label:t.jsx("span",{className:"type-label text-fg-3",children:"Demo activity"}),className:"mr-2 align-baseline"})," ",e]}):null}export{n as A};
+//# sourceMappingURL=ActivityNote-DU1hEgx9.js.map

@@ -1,0 +1,2 @@
+import{j as e}from"./icons-DFTREsu7.js";function i({id:x,title:l,dek:t,aside:s}){return e.jsxs("div",{className:"flex flex-wrap items-end justify-between gap-x-6 gap-y-2 border-b border-rule pb-3",children:[e.jsxs("div",{className:"min-w-0 max-w-3xl",children:[e.jsx("h2",{id:x,className:"type-display text-h3 text-fg",children:l}),t?e.jsx("p",{className:"mt-1 text-pretty text-ui text-fg-2",children:t}):null]}),s?e.jsx("div",{className:"min-w-0 text-caption text-fg-3",children:s}):null]})}export{i as S};
+//# sourceMappingURL=SectionHead-D9K0oreT.js.map

@@ -1,0 +1,2 @@
+import{a as u}from"./icons-DFTREsu7.js";import{u as i,i as n}from"./demoAccounts-Bq6pmbxC.js";import{u as m}from"./StatusDot-CvCU2fHc.js";import{u as f,a as p}from"./useConnect-BRTFwwPc.js";function h(){const c=f(),{connector:t}=i(),{connectAsync:s}=p(),e=m();return u.useCallback(async r=>{const o=c.find(a=>n(a));!o||!n(o)||(o.selectAccount(r),n(t)||await s({connector:o,chainId:e}))},[c,t,s,e])}export{h as u};
+//# sourceMappingURL=useActAs-7qDUCFUN.js.map

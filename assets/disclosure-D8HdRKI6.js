@@ -1,0 +1,2 @@
+import{y as e,i as a,F as o}from"./StatusDot-CvCU2fHc.js";function s(t){return e(t)?"This is a recording of a local devnet: its trades and orders came from fictional demo accounts run by the seed script and the team's simulator.":a(t)?"Trades and orders on this devnet come from fictional demo accounts run by the seed script and the team's simulator.":t===o?"Trades on this network come from fictional demo accounts run by the team's simulator, and from anyone testing with a wallet.":null}export{s as a};
+//# sourceMappingURL=disclosure-D8HdRKI6.js.map
